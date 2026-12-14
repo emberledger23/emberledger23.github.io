@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真人模拟器可脱身服全去掉_沉浸式角色模拟平台_真实互动体验</title>
+<meta name="description" content="真人模拟器可脱身服全去掉主题品牌站，介绍沉浸式角色模拟平台的服务、体验场景与使用流程，提供可自定义形象、自由切换场景的互动体验说明。">
+<meta name="keywords" content="真人模拟器可脱身服全去掉,角色模拟平台,沉浸式互动体验,虚拟形象自定义">
+<link rel="canonical" href="https://www.example-simulator.cn/">
+<meta property="og:title" content="真人模拟器可脱身服全去掉_沉浸式角色模拟平台_真实互动体验">
+<meta property="og:description" content="真人模拟器可脱身服全去掉主题品牌站，介绍沉浸式角色模拟平台的服务、体验场景与使用流程。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3a8c;
+  --accent:#12b3a8;
+  --accent-soft:#e3f6f4;
+  --ink:#1b2330;
+  --ink-soft:#4b5666;
+  --line:#dbe3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(17,42,84,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{padding:.45rem .75rem;border-radius:999px;color:var(--ink-soft);font-size:.94rem;transition:.22s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;justify-content:center;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-size:.94rem;cursor:pointer;transition:.22s;font-family:inherit;font-weight:600;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--accent-soft);border-color:var(--accent)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand-deep)}
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(18,179,168,.20),transparent 65%),
+    radial-gradient(700px 360px at 5% 0%,rgba(31,111,235,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff, #eef4fd 90%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#0a7a72;
+  font-size:.8rem;font-weight:700;letter-spacing:.5px;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 1rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand)}
+.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin:0;padding:0;list-style:none}
+.hero-stats li strong{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.hero-stats li span{font-size:.85rem;color:var(--ink-soft)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{padding:.9rem 1.1rem;font-size:.88rem;color:var(--ink-soft);border-top:1px solid var(--line)}
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.4}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:.4rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(17,42,84,.12);border-color:#c6d8f5}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent-soft),#eaf2ff);
+  color:var(--brand-deep);font-weight:800;font-size:1.1rem;margin-bottom:.9rem;
+}
+/* Feature media rows */
+.media-row{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;padding:1rem 0}
+.media-row:nth-child(even) .media-txt{order:2}
+.media-row img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover}
+.media-txt h3{font-size:1.3rem;margin:0 0 .7rem}
+.media-txt p{color:var(--ink-soft);margin:0 0 .8rem}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.checks li{padding-left:1.6rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);cursor:pointer;font-size:.9rem;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.scene{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.scene:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.scene-body h3{margin:0;font-size:1.03rem}
+.scene-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.scene-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem}
+.scene-tags span{font-size:.75rem;background:var(--accent-soft);color:#0a7a72;padding:.15rem .55rem;border-radius:999px}
+.scene-actions{display:flex;align-items:center;justify-content:space-between;margin-top:.7rem;font-size:.85rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;
+  font-size:.85rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.on{background:#fff2f2;border-color:#f3a8a8;color:#c0392b}
+.fav-btn.on{background:#fff8e6;border-color:#f0c95b;color:#a97b00}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:1.3rem;display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:.2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#1aa7a0);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff}
+.cta p{margin:0;color:#e3ecff;font-size:.96rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#e9f0ff}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+/* Footer */
+footer.site{background:#0f1a2c;color:#c4cfdf;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#c4cfdf}
+footer.site a:hover{color:#fff}
+.foot-brand .logo{color:#fff;margin-bottom:.6rem}
+.foot-brand p{font-size:.9rem;margin:0;color:#9fb0c6}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8fa2bb}
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f1a2c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,35,.55);display:none;place-items:center;z-index:210;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin:0 0 1rem}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.9rem;margin-bottom:.7rem;
+}
+.modal textarea{min-height:84px;resize:vertical}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:var(--shadow);z-index:90;
+}
+.back-top.show{display:grid}
+/* Responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.scene-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media(max-width:768px){
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(17,42,84,.10);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{display:block;padding:.7rem 1.4rem;border-radius:0}
+  .menu-toggle{display:inline-flex}
+  .nav-tools .hide-sm{display:none}
+  .grid-3,.scene-grid,.grid-2,.media-row,.steps{grid-template-columns:1fr}
+  .media-row:nth-child(even) .media-txt{order:0}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>真人模拟器可脱身服全去掉</div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#service">核心服务</a></li>
+        <li><a href="#scenes">体验场景</a></li>
+        <li><a href="#flow">使用流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost hide-sm" id="shareBtn" type="button">分享页面</button>
+      <a class="btn btn-primary" href="#contact">预约体验</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">沉浸式角色模拟 · 全场景自定义</span>
+        <h1>真人模拟器可脱身服全去掉，<span class="hl">让角色体验更自由</span></h1>
+        <p class="lead">真人模拟器可脱身服全去掉是一套面向角色体验爱好者的沉浸式模拟方案。平台围绕形象自定义、场景切换与互动演绎三条主线，提供可灵活组合的体验模块，让你在不同设定中自由进入角色，获得自然连贯的互动感受。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">浏览体验场景</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制主页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>36+</strong><span>可组合体验场景</span></li>
+          <li><strong>12 类</strong><span>形象与风格模板</span></li>
+          <li><strong>4 步</strong><span>完成一次角色设定</span></li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="真人模拟器可脱身服全去掉平台的角色设定界面展示" width="900" height="675" loading="eager">
+        <div class="cap">形象设定 · 场景切换 · 互动演绎，一次完成</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Platform Overview</div>
+        <h2>什么是真人模拟器可脱身服全去掉体验</h2>
+        <p>我们把角色模拟拆成可调节的模块，从形象外观到互动语气都可以单独设置。真人模拟器可脱身服全去掉强调的是"可进入、可退出"的自由度：体验者既能沉浸其中，也能随时回到自己的节奏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">形</div>
+          <h3>形象自由设定</h3>
+          <p>提供多套外观模板与细节选项，从头像风格到服饰搭配均可调整，让每一次角色登场都有清晰辨识度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">境</div>
+          <h3>场景随时切换</h3>
+          <p>城市街景、静谧室内、户外自然等场景按主题归类，切换时保留角色状态，避免体验被中断。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">演</div>
+          <h3>互动自然连贯</h3>
+          <p>围绕设定生成对话与情节线索，强调语气、节奏与反应的一致性，让角色扮演更接近真实交流。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">控</div>
+          <h3>边界清晰可控</h3>
+          <p>体验时长、互动强度与内容范围均可预设，随时暂停或结束，保证整个过程在可掌握的范围内。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">记</div>
+          <h3>角色档案留存</h3>
+          <p>喜欢的形象设定可保存为档案，下次进入时一键调用，减少重复配置，保持角色连续性。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>数据安全优先</h3>
+          <p>个人设定与互动记录采用加密存储，仅本人可见，可随时导出或清除，使用更安心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Core Services</div>
+        <h2>核心服务：从设定到演绎的完整链路</h2>
+        <p>真人模拟器可脱身服全去掉围绕三个服务层次展开，既适合初次尝试的体验者，也适合希望长期维护角色设定的深度用户。</p>
+      </div>
+
+      <div class="media-row">
+        <div class="media-txt">
+          <h3>一、形象工作台</h3>
+          <p>在形象工作台中，你可以挑选基础模板，再逐项调整发型、服饰、配色与气质标签。系统会根据选择实时预览效果，并给出风格一致性建议，避免元素堆叠造成冲突。</p>
+          <ul class="checks">
+            <li>12 类风格模板，覆盖日常、复古、未来等方向</li>
+            <li>支持保存多套形象，随时切换不丢失</li>
+            <li>预览画面与最终呈现保持一致</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="形象工作台中调整角色外观设定的操作场景" width="900" height="563" loading="lazy">
+      </div>
+
+      <div class="media-row">
+        <div class="media-txt">
+          <h3>二、场景编排器</h3>
+          <p>场景编排器把环境、时间与情节线索组合成可复用的体验方案。你可以为同一角色安排不同场景，也可以为同一场景更换角色，组合出属于自己的体验节奏。</p>
+          <ul class="checks">
+            <li>36 组以上场景模块，支持自由搭配</li>
+            <li>可设置体验时长与情节推进速度</li>
+            <li>场景方案可导出分享给好友</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="场景编排器中组合不同体验环境的界面示意" width="900" height="563" loading="lazy">
+      </div>
+
+      <div class="media-row">
+        <div class="media-txt">
+          <h3>三、互动演绎室</h3>
+          <p>进入演绎室后，角色会按照设定进行自然回应。你可以通过语气、话题与节奏引导情节发展，也可以随时暂停、回看或结束本次体验，整个过程由你主导。</p>
+          <ul class="checks">
+            <li>回应风格与角色设定保持一致</li>
+            <li>支持中途调整强度与话题方向</li>
+            <li>体验结束后生成简要回顾</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="互动演绎室中体验者与角色进行场景对话的画面" width="900" height="563" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenes -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Scene Library</div>
+        <h2>体验场景库：挑选你的下一段设定</h2>
+        <p>场景库按主题分类整理，点击标签可筛选。每个场景都标注了适配的形象方向与推荐时长，方便快速找到合适组合。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="city" type="button">都市日常</button>
+        <button class="chip" data-filter="nature" type="button">自然户外</button>
+        <button class="chip" data-filter="story" type="button">剧情向</button>
+        <button class="chip" data-filter="retro" type="button">复古风格</button>
+      </div>
+
+      <div class="scene-grid" id="sceneGrid">
+        <article class="scene" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="都市日常场景中角色漫步街头的环境画面" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>城市清晨漫步</h3>
+            <p>以通勤时段的街道为背景，适合设定轻快自然的对话节奏，角色状态从清晨的安静逐渐过渡到城市的忙碌。</p>
+            <div class="scene-tags"><span>都市日常</span><span>30 分钟</span><span>轻快</span></div>
+            <div class="scene-actions">
+              <button class="like-btn" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="自然户外场景中森林步道与光影交错的画面" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>林间午后散步</h3>
+            <p>开阔的自然环境自带舒缓氛围，适合长时间慢节奏互动。角色会更注重倾听与回应，让对话自然延展。</p>
+            <div class="scene-tags"><span>自然户外</span><span>45 分钟</span><span>舒缓</span></div>
+            <div class="scene-actions">
+              <button class="like-btn" type="button" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="剧情向场景中带有叙事氛围的室内光影画面" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>悬疑线索之夜</h3>
+            <p>以线索推进为核心的情节设定，角色会围绕关键信息给出暗示与回应，适合喜欢推理和探索的体验者。</p>
+            <div class="scene-tags"><span>剧情向</span><span>60 分钟</span><span>紧张</span></div>
+            <div class="scene-actions">
+              <button class="like-btn" type="button" data-count="214">♡ <span>214</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="retro">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="复古风格场景中旧式书桌与暖色灯光的布置" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>旧书房来信</h3>
+            <p>复古书房环境配合书信体互动，角色以书写与朗读的方式表达情绪，节奏缓慢，适合安静的夜晚体验。</p>
+            <div class="scene-tags"><span>复古风格</span><span>40 分钟</span><span>温柔</span></div>
+            <div class="scene-actions">
+              <button class="like-btn" type="button" data-count="73">♡ <span>73</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市夜景场景中灯光与建筑轮廓构成的环境" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>天台夜色对谈</h3>
+            <p>入夜后的天台是适合深谈的场景。角色会在安静环境中展开更细腻的表达，适合梳理情绪与想法。</p>
+            <div class="scene-tags"><span>都市日常</span><span>35 分钟</span><span>安静</span></div>
+            <div class="scene-actions">
+              <button class="like-btn" type="button" data-count="155">♡ <span>155</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海边自然场景中开阔沙滩与浅色天空的画面" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>海岸线旁独白</h3>
+            <p>开阔海岸带来松弛感，适合让角色进行独白式表达。你可以选择倾听，也可以随时接过话题。</p>
+            <div class="scene-tags"><span>自然户外</span><span>50 分钟</span><span>开阔</span></div>
+            <div class="scene-actions">
+              <button class="like-btn" type="button" data-count="118">♡ <span>118</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">当前筛选下暂无场景，试试其他标签。</div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">How It Works</div>
+        <h2>四步开始你的角色体验</h2>
+        <p>真人模拟器可脱身服全去掉的流程设计尽量简化配置步骤，让注意力集中在体验本身。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>创建档案</h3>
+          <p>填写基础偏好，选择形象方向，建立属于你的角色档案。</p>
+        </div>
+        <div class="step">
+          <h3>挑选场景</h3>
+          <p>从场景库中选择环境与情节类型，设定体验时长与节奏。</p>
+        </div>
+        <div class="step">
+          <h3>进入演绎</h3>
+          <p>在演绎室中与角色互动，随时调整强度或暂停本次体验。</p>
+        </div>
+        <div class="step">
+          <h3>回顾保存</h3>
+          <p>结束后查看简要回顾，保存喜欢的设定，为下次做准备。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>准备好进入下一段设定了吗</h2>
+          <p>留下你的体验意向，我们会发送场景清单与使用指南。真人模拟器可脱身服全去掉支持随时暂停与退出，你可以按自己的节奏慢慢探索。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">获取体验指南</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问答</h2>
+        <p>关于真人模拟器可脱身服全去掉体验的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体验过程中可以随时退出吗？<span class="sign">+</span></button>
+          <div class="faq-a">可以。演绎室内提供了随时暂停与结束的控制入口，退出后角色档案与场景设定会保留，下次可继续使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">形象设定的组合有数量限制吗？<span class="sign">+</span></button>
+          <div class="faq-a">基础账户可保存多套形象档案，组合方式没有硬性限制。若需要长期维护大量设定，可以在账户设置中查看存储说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">场景之间的切换会丢失进度吗？<span class="sign">+</span></button>
+          <div class="faq-a">不会。场景切换会保留当前角色状态与对话进度，返回原场景时可以从上次的位置继续，无需重新设定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">互动记录如何保存与清除？<span class="sign">+</span></button>
+          <div class="faq-a">互动结束后会生成简要回顾，默认保存在个人账户中且仅本人可见。你可以在账户设置中一键导出或清除全部记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">初次使用需要准备什么？<span class="sign">+</span></button>
+          <div class="faq-a">只需要确定一个形象方向和想尝试的场景类型即可开始。系统会提供引导提示，帮助你在几分钟内完成第一套设定。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="logo"><span class="dot" aria-hidden="true"></span>真人模拟器可脱身服全去掉</div>
+      <p>专注于沉浸式角色模拟体验的品牌站点，围绕形象设定、场景编排与互动演绎提供完整方案。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#service">核心服务</a></li>
+        <li><a href="#scenes">体验场景</a></li>
+        <li><a href="#flow">使用流程</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>体验支持</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">获取指南</a></li>
+        <li><a href="#contact">反馈建议</a></li>
+        <li><a href="#scenes">场景清单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于我们</h4>
+      <ul>
+        <li>服务时间：每日 09:00 - 22:00</li>
+        <li>体验咨询：hello@example-simulator.cn</li>
+        <li>内容更新：2026 年 12 月</li>
+        <li><button class="btn btn-ghost" id="shareBtn2" type="button" style="margin-top:.4rem">分享本站</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 真人模拟器可脱身服全去掉 · 沉浸式角色模拟体验</span>
+    <span>本站内容为品牌展示与体验说明，实际功能以产品页面为准</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">获取体验指南</h3>
+    <p id="modalDesc">留下联系方式，我们会把场景清单与使用说明发送给你。</p>
+    <input type="text" id="modalInput" placeholder="你的称呼或邮箱" aria-label="你的称呼或邮箱">
+    <textarea id="modalText" placeholder="想了解哪类场景？可简单描述" aria-label="补充说明"></textarea>
+    <div class="close-row">
+      <button class="btn btn-ghost" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalOk" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('主页链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click',copyLink);
+
+  /* 分享提示 */
+  function share(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){});
+    }else{
+      showToast('分享链接：'+url);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',share);
+  document.getElementById('shareBtn2').addEventListener('click',share);
+
+  /* 场景筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var scenes=document.querySelectorAll('.scene');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      scenes.forEach(function(s){
+        var ok=(f==='all'||s.getAttribute('data-cat')===f);
+        s.style.display=ok?'':'none';
+        if(ok)visible++;
+      });
+      noResult.style.display=visible?'none':'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var on=btn.classList.toggle('on');
+      btn.innerHTML=(on?'♥ ':'♡ ')+'<span>'+(base+(on?1:0))+'</span>';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,desc,withInput){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    document.getElementById('modalInput').style.display=withInput?'':'none';
+    modalText.style.display=withInput?'':'none';
+    modalText.value='';
+    document.getElementById('modalInput').value='';
+    mask.classList.add('show');
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('获取体验指南','留下联系方式，我们会把场景清单与使用说明发送给你。',true);
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈建议','告诉我们你希望增加哪类场景或功能，我们会认真阅读每一条反馈。',true);
+  });
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.getElementById('modalOk').addEventListener('click',function(){
+    closeModal();
+    showToast('已收到，感谢你的参与');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"真人模拟器可脱身服全去掉",
+  "url":"https://www.example-simulator.cn/",
+  "description":"真人模拟器可脱身服全去掉主题品牌站，介绍沉浸式角色模拟平台的服务、体验场景与使用流程。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"真人模拟器可脱身服全去掉",
+    "url":"https://www.example-simulator.cn/"
+  }
+}
+</script>
+</body>
+</html>
