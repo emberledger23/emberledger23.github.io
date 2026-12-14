@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲经典_亚洲经典影视回顾_亚洲经典文化影像</title>
+<meta name="description" content="亚洲经典官方专题站，系统梳理亚洲经典电影、剧集与影像文化作品，提供年代片单、导演访谈、影评解析与线下展映资讯，重温跨越时代的亚洲经典。">
+<meta name="keywords" content="亚洲经典,亚洲经典影视,亚洲经典电影,经典影片回顾,亚洲影像文化">
+<meta name="author" content="亚洲经典">
+<meta property="og:title" content="亚洲经典_亚洲经典影视回顾_亚洲经典文化影像">
+<meta property="og:description" content="系统梳理亚洲经典电影、剧集与影像文化作品，提供年代片单、导演访谈、影评解析与展映资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.asianclassics.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲经典",
+  "url": "https://www.asianclassics.example/",
+  "description": "亚洲经典影像文化专题站，收录亚洲经典电影、剧集与时代影像档案。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "亚洲经典",
+    "logo": "https://www.asianclassics.example/logo.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亚洲经典",
+  "url": "https://www.asianclassics.example/",
+  "foundingDate": "2014-06-18",
+  "areaServed": "亚洲",
+  "description": "专注亚洲经典影像整理、修复、展映与研究的文化机构。"
+}
+</script>
+<style>
+:root{
+  --brand:#1d4e6b;
+  --brand-2:#2f7fa8;
+  --accent:#d98324;
+  --accent-2:#e8a94a;
+  --ink:#17222b;
+  --ink-2:#41535f;
+  --line:#d9e2e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,34,43,.08);
+  --shadow-lg:0 14px 40px rgba(23,34,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:92%;max-width:1200px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  font-family:Georgia,serif;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:#e7f0f5;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  display:inline-block;padding:.5rem 1.1rem;border-radius:999px;
+  background:var(--accent);color:#fff;font-weight:600;font-size:.92rem;
+  box-shadow:0 4px 14px rgba(217,131,36,.32);
+  transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{transform:translateY(-2px);color:#fff;box-shadow:0 8px 22px rgba(217,131,36,.4)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12384f 0%,#1d4e6b 48%,#2f7fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,169,74,.28),transparent 46%),
+    radial-gradient(circle at 12% 88%,rgba(47,127,168,.45),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#d6e6ee;font-size:1.03rem;margin:0 0 1.5rem;max-width:38rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  cursor:pointer;border:2px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 24px rgba(217,131,36,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#c4721a;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#b9d2dd}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.hero-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{padding:.85rem 1rem;font-size:.86rem;color:#dcebf2}
+.hero-card figcaption b{display:block;color:#fff;font-size:.98rem;margin-bottom:.15rem}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#e3eef4;padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:0 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.bg-white{background:#fff}
+.bg-tint{background:linear-gradient(180deg,#eaf2f7,#f4f8fa)}
+
+/* Search + filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.5rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,168,.16)}
+.search-box::before{content:"🔍";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.tag-group{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe9ef}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,78,107,.9);color:#fff;
+  font-size:.74rem;font-weight:600;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.7;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;font-size:.82rem;color:#6b7f8b}
+.card-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.liked{background:#fdece0;border-color:var(--accent);color:#a85c10;font-weight:600}
+.mini-btn.saved{background:#e5f1f8;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* Archive timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:108px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{display:grid;grid-template-columns:96px 1fr;gap:1.5rem;padding:.9rem 0;position:relative}
+.timeline li::after{content:"";position:absolute;left:103px;top:1.5rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline .year{font-weight:800;color:var(--brand);font-size:1.02rem;text-align:right;padding-top:.1rem}
+.timeline .desc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;box-shadow:var(--shadow)}
+.timeline .desc h3{margin:0 0 .25rem;font-size:1rem}
+.timeline .desc p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Quote / editorial */
+.editorial{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.editorial-quote{
+  background:linear-gradient(140deg,#1d4e6b,#2f7fa8);color:#fff;border-radius:18px;
+  padding:2.2rem;box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.editorial-quote::before{
+  content:"“";position:absolute;top:-2.4rem;right:.6rem;font-size:11rem;font-family:Georgia,serif;
+  color:rgba(255,255,255,.14);line-height:1;
+}
+.editorial-quote p{font-size:1.06rem;line-height:1.9;margin:0 0 1rem;position:relative;z-index:2}
+.editorial-quote cite{font-style:normal;font-size:.88rem;color:#c9e0ea}
+.editorial-text h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 .9rem}
+.editorial-text p{color:var(--ink-2);margin:0 0 .9rem;font-size:.96rem}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Newsletter / CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#163d55,#2a6f95);color:#fff;border-radius:18px;
+  padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.3vw,1.6rem)}
+.cta-band p{margin:0;color:#cfe3ec;font-size:.94rem}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:999px;border:0;font-size:.94rem;
+  background:#f4f8fa;color:var(--ink);
+}
+.subscribe input:focus{outline:3px solid var(--accent);outline-offset:1px}
+
+/* Footer */
+.site-footer{background:#132b3a;color:#c3d5df;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p{font-size:.88rem;line-height:1.8;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#b8cedb}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.82rem;color:#8fa8b6}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:100;opacity:0;transition:transform .3s,opacity .3s;
+  box-shadow:var(--shadow-lg);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:60;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .28s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+  .hero-card{max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .editorial{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .container{width:94%}
+  .nav-toggle{display:inline-block}
+  .header-cta{display:none}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem;border-radius:8px}
+  section{padding:2.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .timeline::before{left:8px}
+  .timeline li{grid-template-columns:1fr;padding-left:1.8rem;gap:.3rem}
+  .timeline li::after{left:3px;top:1.15rem}
+  .timeline .year{text-align:left}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta-band{padding:1.8rem}
+  .editorial-quote{padding:1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="亚洲经典 首页">
+      <span class="logo-mark" aria-hidden="true">AC</span>
+      <span>亚洲经典</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#films">经典片单</a></li>
+        <li><a href="#archive">影像档案</a></li>
+        <li><a href="#editorial">影评手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#films">浏览片单</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">亚洲经典：把跨越时代的<em>影像记忆</em>重新照亮</h1>
+        <p>亚洲经典是一个专注亚洲电影、剧集与时代影像梳理的文化平台。我们以影像档案、修复展映与深度影评为主线，陪伴观众重看那些在胶片与磁带里沉淀下来的亚洲经典，理解它们如何在今天仍然动人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看本季片单</a>
+          <a class="btn btn-ghost" href="#archive">走进影像档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>部作品条目</span></div>
+          <div><strong>36</strong><span>个亚洲地区影像专题</span></div>
+          <div><strong>14 年</strong><span>持续整理与展映</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/id/1025/900/675" alt="黄昏下手持胶片放映机的影像修复工作场景" loading="eager" width="900" height="675">
+        <figcaption>
+          <b>本季主展 · 修复中的旧时光</b>
+          聚焦上世纪五十至九十年代的亚洲经典修复项目，四城联动放映。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="bg-white" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="about-title">为什么我们仍在谈论亚洲经典</h2>
+        <p>亚洲经典不是怀旧商品，而是一条理解亚洲社会、家庭与城市变化的线索。我们相信影像拥有保存时间的能力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1062/800/500" alt="电影资料馆内整齐排列的亚洲经典胶片盒" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>档案先行</h3>
+            <p>每一部亚洲经典背后都有保存与流失的故事。我们记录拷贝编号、修复批次与原始语言信息，让资料可以被检索、被引用、被讨论。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1074/800/500" alt="放映厅里观众观看经典影片的黑白老照片" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>观演同行</h3>
+            <p>影像的意义在观看时被完成。我们组织小型放映、映后谈与影迷读书会，把单向的观赏变成可以彼此交换经验的现场。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1080/800/500" alt="影评人桌上摊开的经典电影手记与笔" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>写作求证</h3>
+            <p>关于亚洲经典的叙述常被简化或误传。我们坚持交叉核对剧照、台词本与主创访谈，让影评建立在可查证的材料之上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="bg-tint" aria-labelledby="films-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">经典片单</span>
+        <h2 id="films-title">本季亚洲经典推荐片单</h2>
+        <p>按地域与主题筛选，快速找到你想重看的亚洲经典。搜索框支持片名、导演与关键词过滤。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索经典片单</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、导演或主题…" autocomplete="off">
+        </div>
+        <div class="tag-group" id="tagGroup" role="group" aria-label="主题筛选">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="家庭" type="button">家庭</button>
+          <button class="tag-btn" data-tag="城市" type="button">城市</button>
+          <button class="tag-btn" data-tag="武侠" type="button">武侠</button>
+          <button class="tag-btn" data-tag="青春" type="button">青春</button>
+          <button class="tag-btn" data-tag="纪录" type="button">纪录</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 部亚洲经典条目</p>
+
+      <div class="grid grid-3" id="filmGrid">
+        <article class="card" data-tag="家庭" data-keys="潮汐 陈树声 家庭 海边">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1015/800/500" alt="海边小镇上亚洲经典家庭影片《潮汐以南》的剧照场景" loading="lazy" width="800" height="500"><span class="card-badge">家庭</span></div>
+          <div class="card-body">
+            <h3>《潮汐以南》</h3>
+            <p>陈树声 1987 年作品。以一次渔汛季节的家庭迁徙为线索，用克制的长镜头记录亚洲海边小镇的生活秩序，被视为家庭题材亚洲经典的范本。</p>
+            <div class="card-meta"><span>导演：陈树声</span><span>1987 · 修复版</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="132">👍 推荐 132</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市" data-keys="长街 林砚秋 城市 夜班">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1016/800/500" alt="城市夜班电车与街道灯光的亚洲经典影片《长街灯火》画面" loading="lazy" width="800" height="500"><span class="card-badge">城市</span></div>
+          <div class="card-body">
+            <h3>《长街灯火》</h3>
+            <p>林砚秋执导。影片白天睡觉、夜晚工作的主角穿行于旧城与新区之间，把亚洲城市化的速度与个体孤独并置，是城市题材亚洲经典的代表作。</p>
+            <div class="card-meta"><span>导演：林砚秋</span><span>1991 · 数字修复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="98">👍 推荐 98</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="武侠" data-keys="剑影 周牧之 武侠 竹">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1018/800/500" alt="竹林间刀剑对峙的亚洲经典武侠片《剑影东篱》剧照" loading="lazy" width="800" height="500"><span class="card-badge">武侠</span></div>
+          <div class="card-body">
+            <h3>《剑影东篱》</h3>
+            <p>周牧之 1979 年武侠经典。竹林、渡口与客栈三段式结构被后来的亚洲经典动作设计反复引用，节奏简练，武打与留白并重。</p>
+            <div class="card-meta"><span>导演：周牧之</span><span>1979 · 胶片原始版</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="176">👍 推荐 176</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="青春" data-keys="夏日 许映 青春 校园">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1020/800/500" alt="午后操场奔跑的少年与亚洲经典青春电影《夏日尽头》剧照" loading="lazy" width="800" height="500"><span class="card-badge">青春</span></div>
+          <div class="card-body">
+            <h3>《夏日尽头》</h3>
+            <p>许映执导的青春题材亚洲经典。以毕业那年的一场暴雨为核心场景，捕捉青少年在告别前的犹疑与勇气，配乐至今仍被反复聆听。</p>
+            <div class="card-meta"><span>导演：许映</span><span>1996 · 4K 修复</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="143">👍 推荐 143</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-keys="河 渡口 纪录 手艺">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1035/800/500" alt="老船工在河面修船的亚洲经典纪录电影《渡口三年》画面" loading="lazy" width="800" height="500"><span class="card-badge">纪录</span></div>
+          <div class="card-body">
+            <h3>《渡口三年》</h3>
+            <p>一部关于手艺与迁徙的纪录式亚洲经典。摄制组在同一渡口驻留三年，记录了渡船师傅一家的日常，是研究近代亚洲水上生活的珍贵影像。</p>
+            <div class="card-meta"><span>导演：韩伯安</span><span>1984 · 纪录长片</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="87">👍 推荐 87</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-keys="庭院 苏文亭 家庭 雨季">
+          <div class="card-thumb"><img src="https://picsum.photos/id/1043/800/500" alt="雨季庭院里晾晒衣物的亚洲经典家庭影片《庭院雨季》剧照" loading="lazy" width="800" height="500"><span class="card-badge">家庭</span></div>
+          <div class="card-body">
+            <h3>《庭院雨季》</h3>
+            <p>苏文亭导演对家族记忆的一次温和回溯。三代人围绕一座即将拆迁的老庭院展开对话，被视为亚洲经典家庭叙事中被低估的佳作。</p>
+            <div class="card-meta"><span>导演：苏文亭</span><span>1993 · 修复院线版</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="64">👍 推荐 64</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" class="bg-white" aria-labelledby="archive-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影像档案</span>
+        <h2 id="archive-title">亚洲经典的四十年时间线</h2>
+        <p>从上世纪胶片黄金期到数字修复时代，我们把亚洲经典的保存与再发现整理成一条清晰的时间线。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="year">1970s</span>
+          <div class="desc">
+            <h3>胶片高峰与地域风格成形</h3>
+            <p>各地片厂产量攀升，武侠、家庭剧与城市喜剧逐渐形成鲜明的亚洲风格。这一时期留下的亚洲经典母带，成为今日修复工作的起点。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1980s</span>
+          <div class="desc">
+            <h3>纪录影像与手艺人故事</h3>
+            <p>一批关注渡口、渔村与街巷的记录者出现，他们的镜头让亚洲经典不再只是剧情片，也包含普通人的时间切面。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1990s</span>
+          <div class="desc">
+            <h3>城市经验的集体书写</h3>
+            <p>城市化加速，夜班、长街与旧城拆迁成为高频意象。亚洲经典开始被更多国际影展关注，影评写作也随之活跃。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2000s</span>
+          <div class="desc">
+            <h3>录像带与 DVD 的二次传播</h3>
+            <p>家用影音进入客厅，亚洲经典的传播半径第一次突破院线，影迷社群开始自发整理片目与台词本。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2010s</span>
+          <div class="desc">
+            <h3>数字修复与资料馆合作</h3>
+            <p>修复技术成熟，多国资料馆联合整理亚洲经典片库。我们在这一阶段建立了可检索的条目档案与修复版本对照表。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2020s</span>
+          <div class="desc">
+            <h3>重映、城市展映与代际对话</h3>
+            <p>亚洲经典以修复版重回大银幕，年轻观众通过映后谈与老观众对话。影像的时间感在一次次放映中被重新确认。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="editorial" class="bg-tint" aria-labelledby="editorial-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影评手记</span>
+        <h2 id="editorial-title">重看亚洲经典，我们在看什么</h2>
+        <p>我们邀请策展人与影评人写下观看亚洲经典的现场感受，聊镜头、聊声音，也聊被影像改变的个人经验。</p>
+      </div>
+      <div class="editorial">
+        <blockquote class="editorial-quote">
+          <p>修复一部亚洲经典并不只是让画面变亮，而是重新确认它在时间里的位置。每一次放映，都是一次与四十年前的观众交换目光的机会。</p>
+          <cite>—— 策展人 顾岑 · 本季展映前言</cite>
+        </blockquote>
+        <div class="editorial-text">
+          <h2>从“看过”到“看懂”</h2>
+          <p>许多亚洲经典在首映时并未被充分理解，它们真正的观众往往出现在多年之后。当我们重看《长街灯火》里的那段夜班电车，看到的不再只是怀旧，而是城市如何重新安排一个人的作息与情感。</p>
+          <p>《潮汐以南》的力量来自它对沉默的使用。角色很少直接表态，镜头把注意力留在海面、绳结与饭桌上。这种处理让亚洲经典的家庭叙事有了更宽的呼吸空间。</p>
+          <p>我们坚持做一件偏慢的事：把每一部亚洲经典的拍摄年份、语言、修复来源与首映信息写清楚，再用影评去解释它为什么值得再看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于亚洲经典的常见疑问</h2>
+        <p>整理观众最常提出的问题，帮助你更好地进入亚洲经典的观看与收藏。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一部影片是否属于亚洲经典？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们主要看三个维度：作品在影史或观众记忆中的持续影响、影像语言的独特性，以及它是否保存了某个亚洲地区的时代经验。片单中的亚洲经典条目均附有拍摄年份、语言与修复来源，方便你自行判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站点上的片单会持续更新吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。我们按季度更新亚洲经典片单，并在每次展映与修复计划公布时补充条目。已收藏的影片会保留在你的收藏状态中，方便随时回访。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与线下展映与映后谈？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每场亚洲经典展映都会提前两周在联系页面公布时间、地点与报名方式。名额有限时优先向长期订阅观众开放，建议先订阅展映资讯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影像档案中的资料可以引用吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>欢迎在注明来源的前提下引用我们的亚洲经典条目信息。涉及修复剧照与访谈内容时，请通过联系页面邮件说明用途，我们会提供相应授权说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅亚洲经典展映与片单更新</h2>
+          <p>每两周一次，把最新的修复放映、影评手记与亚洲经典条目更新送到你的邮箱。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>关于亚洲经典</h4>
+        <p>亚洲经典文化机构成立于 2014 年，长期从事亚洲经典影像的整理、修复协作、展映与影评写作，希望让跨越时代的作品继续被看见。</p>
+        <p>地址：星光映像中心 三层影像资料室<br>开放时间：周二至周日 10:00–18:00</p>
+      </div>
+      <div>
+        <h4>网站导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#films">经典片单</a></li>
+          <li><a href="#archive">影像档案</a></li>
+          <li><a href="#editorial">影评手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#films">家庭题材亚洲经典</a></li>
+          <li><a href="#films">城市影像回顾</a></li>
+          <li><a href="#films">武侠修复放映</a></li>
+          <li><a href="#faq">观众常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="mailto:hello@asianclassics.example">hello@asianclassics.example</a></li>
+          <li><a href="#editorial">影评投稿通道</a></li>
+          <li><a href="#faq">资料引用说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲经典 · 保留所有权利</span>
+      <span>本页内容围绕亚洲经典电影、剧集与影像文化整理。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = (currentTag === '全部') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.keys + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = tagOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = visible > 0
+      ? '共 ' + visible + ' 部亚洲经典条目'
+      : '没有匹配的亚洲经典条目，试试其他关键词或主题';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('#filmGrid .card').forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var n = liked ? base + 1 : base;
+      likeBtn.textContent = (liked ? '👍 已推荐 ' : '👍 推荐 ') + n;
+      showToast(liked ? '已标记为推荐' : '已取消推荐');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    subForm.reset();
+    showToast('订阅成功，下次展映资讯将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮（滚动到对应区块） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  });
+})();
+</script>
+</body>
+</html>
